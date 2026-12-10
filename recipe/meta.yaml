@@ -1,5 +1,5 @@
 {% set name = "SLiM" %}
-{% set version = "6.0" %}
+{% set version = "6.0.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/MesserLab/SLiM/archive/v{{ version }}.tar.gz
-  sha256: 7ca8d772dd1705d79b9bb40cdcb726d8386d80936db2cba5c9f4ba51836f3024
+  sha256: 93b9efd2c1d87a698850ddb6a4e662fbb5ba4ec8acfc0a5fba1f9f9e4dc05d27
 
 build:
   number: 0
